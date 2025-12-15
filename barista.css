@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    background: #3a1f14;
+    font-family: "Poppins", sans-serif;
+
+    background-image: url("bg barista terms.png");
+    background-repeat: repeat;
+    background-size: 800px;
+    color: #f5e8d8;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px 0;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 120px;
+  margin-top: 100px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #f5e8d8;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: -120px;
+  margin-left: -100px;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+}
+
+.menu .tab {
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu .tab.active {
+  background: rgba(255, 224, 186, 0.2);
+  border: 1px solid rgba(255, 224, 186, 0.4);
+}
+
+/* =============================
+   CARD DEFAULT (FOTO KIRI)
+   ============================= */
+.card {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    background: none;
+    padding: 25px 0;
+    border-radius: 14px;
+    margin-bottom: 50px;
+    margin-left: -80px;   /* geser sedikit ke kiri */
+}
+
+/* =============================
+   CARD KEDUA (FOTO KANAN)
+   ============================= */
+.card-right {
+    flex-direction: row-reverse;   /* foto pindah ke kanan */
+    margin-left: -80px;            /* tetap sama biar sejajar dengan card 1 */
+}
+
+.card-right .card-content {
+    text-align: left;              /* teks tetap rata kiri */
+}
+
+/* =============================
+   FRAME FOTO
+   ============================= */
+.photo-frame {
+    background: #f6eadd;
+    padding: 12px;
+    border-radius: 12px;
+    width: 250px;
+    min-height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+.photo-frame img {
+    width: 90%;
+    border-radius: 8px;
+}
+
+.antar-card {
+    margin: 50px 0; /* jarak atas bawah */
+    text-align: left; /* kalau mau teksnya rapi */
+    margin-left: -80px;
+}
+
+/* =============================
+   KONTEN TEKS DI SAMPING FOTO
+   ============================= */
+.card-content {
+    flex: 1;
+    margin-top: 40px;   /* tulisan turun lebih ke bawah */
+}
+
+.card h3 {
+    color: #ffe8c6;
+    margin-top: 5px;
+}
+
+.card p {
+    margin-top: 5px;
+    line-height: 1.6;
+}
+

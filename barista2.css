@@ -1,0 +1,233 @@
+/* =========================
+   GLOBAL
+   ========================= */
+* {
+  box-sizing: border-box;
+  font-family: "Junge", cursive;
+}
+
+body {
+  margin: 0;
+  background-color: #381C0E;
+  background-image: url("bg barista terms.png");
+  background-repeat: repeat;
+  background-size: 800px;
+  color: #f5e8d8;
+ overflow-x: hidden; 
+}
+
+
+.hero {
+  height: 100vh;
+  min-height: 640px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.45) 0%,
+    rgba(0, 0, 0, 0.35) 50%,
+    rgba(0, 0, 0, 0.15) 75%,
+    rgba(0, 0, 0, 0.05) 90%,
+    rgba(0, 0, 0, 0) 100%
+  );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 60px 60px 0;
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 120px;
+  margin-top: 100px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #f5e8d8;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: -120px;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+}
+
+.menu .tab {
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu .tab.active {
+  background: rgba(255, 224, 186, 0.2);
+  border: 1px solid rgba(255, 224, 186, 0.4);
+}
+
+/* =========================
+   HERO TEXT
+   ========================= */
+.hero-text {
+  width: 100%;          /* ⬅️ KUNCI AGAR MELEBAR */
+  margin-top: 120px;
+}
+
+.hero-title {
+  font-size: 70px;
+  margin: 0 0 32px 0;
+  max-width: 700px;  
+  margin-top: 100px;
+}
+
+.hero-desc-section {
+  max-width: 900px;
+  margin: 60px auto 0;
+  margin-top: -0px;
+  padding: 0 20px;
+}
+
+.hero-desc-section .hero-desc {
+  font-size: 18px;
+  line-height: 1.9;
+  color: rgba(245, 232, 216, 0.88);
+  text-align: justify;
+}
+
+
+/* =========================
+   ESPRESSO SECTION
+   ========================= */
+.espresso-section {
+  max-width: 1100px;
+  margin: 180px auto;
+  padding: 0 20px;
+  position: relative;
+}
+
+/* =========================
+   GARIS
+   ========================= */
+.section-line {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.section-line .line {
+  height: 2px;
+  background: rgba(255, 232, 200, 0.7);
+}
+
+.section-line.left {
+  justify-content: flex-start;
+  margin-left: -220px;
+}
+
+.section-line.left .line {
+  width: 55vw;
+}
+
+.section-line.right {
+  justify-content: flex-end;
+  margin-right: -220px;
+}
+
+.section-line.right .line {
+  width: 55vw;
+}
+
+.line-icon {
+  width: 36px;
+}
+
+/* =========================
+   INNER WRAPPER
+   ========================= */
+.section-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* =========================
+   TITLE
+   ========================= */
+.espresso-section.right .section-title {
+  text-align: right;
+  font-size: 40px;
+  margin-right: -85px;
+  margin-top: -30px;
+}
+
+.espresso-section.left .section-title {
+  text-align: left;
+  font-size: 40px;
+  margin-left: -70px;
+  margin-top: -30px;
+}
+
+/* =========================
+   ITEMS (MANUAL POSISI)
+   ========================= */
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* kanan → teks di kiri */
+.espresso-section.right .items {
+  align-items: flex-start;
+  max-width: 1000px;
+}
+
+/* kiri → teks di kanan */
+.espresso-section.left .items {
+  align-items: flex-end;
+  max-width: 520px;
+}
+
+/* =========================
+   ITEM
+   ========================= */
+.item h3 {
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #f4e9db;
+}
+
+.item p {
+  font-size: 20px;
+  line-height: 1.7;
+  color: #e2d4c5;
+}

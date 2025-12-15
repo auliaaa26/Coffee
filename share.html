@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharing</title>
+  <link rel="stylesheet" href="share.css">
+</head>
+<body>
+<a href="webku1.html" class="back-btn"> Back
+</a>
+<section class="coffee-form-section">
+  <h2>Share Your Coffee Story</h2>
+
+  <form id="coffeeForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+
+    <select id="bean" required>
+      <option value="">Favorite Coffee Bean</option>
+      <option>Arabica</option>
+      <option>Robusta</option>
+      <option>Blend</option>
+    </select>
+
+    <select id="style" required>
+      <option value="">How do you drink your coffee?</option>
+      <option>Black</option>
+      <option>With Milk</option>
+      <option>With Sugar</option>
+    </select>
+
+    <textarea id="story" placeholder="Your coffee story..."></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="formResult"></p>
+</section>
+
+<script>
+document.getElementById("coffeeForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const bean = document.getElementById("bean").value;
+  const style = document.getElementById("style").value;
+
+  document.getElementById("formResult").innerText =
+    `Thanks ${name}! You love ${bean} coffee and enjoy it ${style.toLowerCase()}.`;
+});
+</script>
+
+</body>
+</html>
